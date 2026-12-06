@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T02:45:36Z",
+  "checked_at": "2026-12-06T10:58:26Z",
   "first_checked_at": "2026-11-26T22:29:11Z",
   "components": {
     "platform": {
       "state": "operational",
-      "checked_at": "2026-12-06T02:45:36Z",
+      "checked_at": "2026-12-06T10:58:26Z",
       "required_passed": 1,
       "required_total": 1,
       "coverage_complete": false
     },
     "identity": {
       "state": "operational",
-      "checked_at": "2026-12-06T02:45:36Z",
+      "checked_at": "2026-12-06T10:58:26Z",
       "required_passed": 2,
       "required_total": 2,
       "coverage_complete": false
     },
     "academy": {
       "state": "operational",
-      "checked_at": "2026-12-06T02:45:36Z",
+      "checked_at": "2026-12-06T10:58:26Z",
       "required_passed": 2,
       "required_total": 2,
       "coverage_complete": false
     },
     "public_website": {
       "state": "operational",
-      "checked_at": "2026-12-06T02:45:36Z",
+      "checked_at": "2026-12-06T10:58:26Z",
       "required_passed": 1,
       "required_total": 1,
       "coverage_complete": true
     },
     "investor": {
       "state": "operational",
-      "checked_at": "2026-12-06T02:45:36Z",
+      "checked_at": "2026-12-06T10:58:26Z",
       "required_passed": 2,
       "required_total": 2,
       "coverage_complete": false
@@ -262,23 +262,23 @@
     },
     "2026-12-06": {
       "platform": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "identity": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "academy": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "public_website": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "investor": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       }
     }
@@ -1013,6 +1013,28 @@
         },
         {
           "at": "2026-12-06T02:45:36Z",
+          "status": "resolved",
+          "detail": "Monitoring reports resumed; unobserved intervals remain unknown."
+        }
+      ]
+    },
+    {
+      "id": "fb19ffdb-e03",
+      "origin": "monitoring-schedule",
+      "component": "monitoring",
+      "title": "Status monitoring reports delayed",
+      "detail": "No new monitoring report was recorded between 2026-12-06T02:45:36Z and 2026-12-06T10:58:26Z (493 minutes). This is a monitoring-reporting gap, not evidence that a monitored service was down.",
+      "status": "resolved",
+      "started_at": "2026-12-06T10:58:26Z",
+      "ended_at": "2026-12-06T10:58:26Z",
+      "updates": [
+        {
+          "at": "2026-12-06T10:58:26Z",
+          "status": "identified",
+          "detail": "No new monitoring report was recorded between 2026-12-06T02:45:36Z and 2026-12-06T10:58:26Z (493 minutes). This is a monitoring-reporting gap, not evidence that a monitored service was down."
+        },
+        {
+          "at": "2026-12-06T10:58:26Z",
           "status": "resolved",
           "detail": "Monitoring reports resumed; unobserved intervals remain unknown."
         }
@@ -1832,80 +1854,80 @@
   "probes": {
     "workspace": {
       "passed": true,
-      "latency_ms": 462,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 417,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "login": {
       "passed": true,
-      "latency_ms": 493,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 592,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "session": {
       "passed": true,
-      "latency_ms": 841,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 839,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "registration": {
       "passed": true,
-      "latency_ms": 819,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 834,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "academy_home": {
       "passed": true,
-      "latency_ms": 334,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 353,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "academy_lesson": {
       "passed": true,
-      "latency_ms": 402,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 341,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "website_home": {
       "passed": true,
-      "latency_ms": 156,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 159,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "inquiry_config": {
       "passed": true,
-      "latency_ms": 119,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 142,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "investor_home": {
       "passed": true,
-      "latency_ms": 121,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 244,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "investor_session": {
       "passed": true,
-      "latency_ms": 95,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 96,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     },
     "investor_vault": {
       "passed": true,
-      "latency_ms": 91,
-      "checked_at": "2026-12-06T02:45:36Z",
+      "latency_ms": 143,
+      "checked_at": "2026-12-06T10:58:26Z",
       "fail_streak": 0,
-      "success_streak": 30
+      "success_streak": 31
     }
   },
   "probe_daily": {
@@ -2371,52 +2393,52 @@
     },
     "2026-12-06": {
       "workspace": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "login": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "session": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "registration": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "academy_home": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "academy_lesson": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "website_home": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "inquiry_config": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "investor_home": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "investor_session": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       },
       "investor_vault": {
-        "ok": 1,
+        "ok": 2,
         "fail": 0
       }
     }
   },
-  "published_at": "2026-12-06T02:45:36Z",
+  "published_at": "2026-12-06T10:58:26Z",
   "service_state_daily": {
     "2026-11-26": {
       "platform": {
@@ -2609,19 +2631,19 @@
     },
     "2026-12-06": {
       "platform": {
-        "operational": 1
+        "operational": 2
       },
       "identity": {
-        "operational": 1
+        "operational": 2
       },
       "academy": {
-        "operational": 1
+        "operational": 2
       },
       "public_website": {
-        "operational": 1
+        "operational": 2
       },
       "investor": {
-        "operational": 1
+        "operational": 2
       }
     }
   }
