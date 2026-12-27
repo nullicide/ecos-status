@@ -9,6 +9,13 @@
       <title>Status monitoring reports delayed — Resolved</title>
       <description>Monitoring reports resumed; unobserved intervals remain unknown.</description>
       <link>https://status.energycontrolos.com/#incidents</link>
+      <guid isPermaLink="false">ecos-1d4ae86e-7cb-2</guid>
+      <pubDate>Sun, 27 Dec 2026 08:43:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Status monitoring reports delayed — Resolved</title>
+      <description>Monitoring reports resumed; unobserved intervals remain unknown.</description>
+      <link>https://status.energycontrolos.com/#incidents</link>
       <guid isPermaLink="false">ecos-c6073008-c9e-2</guid>
       <pubDate>Sun, 27 Dec 2026 01:59:30 +0000</pubDate>
     </item>
@@ -172,13 +179,6 @@
       <link>https://status.energycontrolos.com/#incidents</link>
       <guid isPermaLink="false">ecos-6357fc8a-599-2</guid>
       <pubDate>Mon, 21 Dec 2026 17:05:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Status monitoring reports delayed — Resolved</title>
-      <description>Monitoring reports resumed; unobserved intervals remain unknown.</description>
-      <link>https://status.energycontrolos.com/#incidents</link>
-      <guid isPermaLink="false">ecos-f491d562-240-2</guid>
-      <pubDate>Mon, 21 Dec 2026 07:25:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
