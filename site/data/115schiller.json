@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "project": "115-schiller",
-  "checked_at": "2026-12-29T06:58:13Z",
+  "checked_at": "2026-12-29T15:43:16Z",
   "first_checked_at": "2026-10-26T22:20:17Z",
   "components": {
     "website": {
       "state": "operational",
-      "success_streak": 178,
+      "success_streak": 179,
       "fail_streak": 0
     },
     "booking": {
       "state": "operational",
-      "success_streak": 178,
+      "success_streak": 179,
       "fail_streak": 0
     },
     "guest": {
       "state": "operational",
-      "success_streak": 178,
+      "success_streak": 179,
       "fail_streak": 0
     },
     "owner": {
       "state": "operational",
-      "success_streak": 178,
+      "success_streak": 179,
       "fail_streak": 0
     },
     "team": {
       "state": "operational",
-      "success_streak": 178,
+      "success_streak": 179,
       "fail_streak": 0
     }
   },
@@ -1441,23 +1441,23 @@
     },
     "2026-12-29": {
       "website": {
-        "ok": 2,
+        "ok": 3,
         "fail": 0
       },
       "booking": {
-        "ok": 2,
+        "ok": 3,
         "fail": 0
       },
       "guest": {
-        "ok": 2,
+        "ok": 3,
         "fail": 0
       },
       "owner": {
-        "ok": 2,
+        "ok": 3,
         "fail": 0
       },
       "team": {
-        "ok": 2,
+        "ok": 3,
         "fail": 0
       }
     }
